@@ -1,0 +1,118 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Accessibility Report - https://www.marcus.com/us/en</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    h1 { border-bottom: 2px solid #333; }
+    .violation { margin-bottom: 30px; padding: 15px; border: 1px solid #ccc; border-radius: 8px; background: #fafafa; }
+    code { background: #f5f5f5; padding: 2px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Accessibility Report</h1>
+  <p><strong>URL:</strong> https://www.marcus.com/us/en</p>
+  <p><strong>Violations found:</strong> 7</p>
+  
+        <div class="violation">
+          <h2>Elements must meet minimum color contrast ratio thresholds (color-contrast)</h2>
+          <p>Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds</p>
+          <p><strong>Impact:</strong> serious</p>
+          <p><strong>WCAG:</strong> wcag2aa, wcag143</p>
+          <ul>
+            <li>
+                  <code>a[href="tel:+18557307283"]</code>
+                  <br/>Fix any of the following:
+  Element has insufficient color contrast of 3.04 (foreground color: #1e9fce, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+                </li>
+          </ul>
+        </div>
+
+        <div class="violation">
+          <h2>Main landmark should not be contained in another landmark (landmark-main-is-top-level)</h2>
+          <p>Ensure the main landmark is at top level</p>
+          <p><strong>Impact:</strong> moderate</p>
+          <p><strong>WCAG:</strong> </p>
+          <ul>
+            <li>
+                  <code>.main-wrapper</code>
+                  <br/>Fix any of the following:
+  The main landmark is contained in another landmark.
+                </li>
+          </ul>
+        </div>
+
+        <div class="violation">
+          <h2>Document should not have more than one main landmark (landmark-no-duplicate-main)</h2>
+          <p>Ensure the document has at most one main landmark</p>
+          <p><strong>Impact:</strong> moderate</p>
+          <p><strong>WCAG:</strong> </p>
+          <ul>
+            <li>
+                  <code>main</code>
+                  <br/>Fix any of the following:
+  Document has more than one main landmark
+                </li>
+          </ul>
+        </div>
+
+        <div class="violation">
+          <h2>Landmarks should have a unique role or role/label/title (i.e. accessible name) combination (landmark-unique)</h2>
+          <p>Ensure landmarks are unique</p>
+          <p><strong>Impact:</strong> moderate</p>
+          <p><strong>WCAG:</strong> </p>
+          <ul>
+            <li>
+                  <code>main</code>
+                  <br/>Fix any of the following:
+  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
+                </li>
+          </ul>
+        </div>
+
+        <div class="violation">
+          <h2>Links must be distinguishable without relying on color (link-in-text-block)</h2>
+          <p>Ensure links are distinguished from surrounding text in a way that does not rely on color</p>
+          <p><strong>Impact:</strong> serious</p>
+          <p><strong>WCAG:</strong> wcag2a, wcag141</p>
+          <ul>
+            <li>
+                  <code>p:nth-child(5) &gt; a</code>
+                  <br/>Fix any of the following:
+  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1e9fce, surrounding text: #aeb6be)
+  The link has no styling (such as underline) to distinguish it from the surrounding text
+                </li>
+          </ul>
+        </div>
+
+        <div class="violation">
+          <h2>Delayed refresh under 20 hours must not be used (meta-refresh)</h2>
+          <p>Ensure &lt;meta http-equiv="refresh"&gt; is not used for delayed refresh</p>
+          <p><strong>Impact:</strong> critical</p>
+          <p><strong>WCAG:</strong> wcag2a, wcag221</p>
+          <ul>
+            <li>
+                  <code>meta[http-equiv="refresh"]</code>
+                  <br/>Fix any of the following:
+  &lt;meta&gt; tag forces timed refresh of page (less than 20 hours)
+                </li>
+          </ul>
+        </div>
+
+        <div class="violation">
+          <h2>Zooming and scaling must not be disabled (meta-viewport)</h2>
+          <p>Ensure &lt;meta name="viewport"&gt; does not disable text scaling and zooming</p>
+          <p><strong>Impact:</strong> critical</p>
+          <p><strong>WCAG:</strong> wcag2aa, wcag144</p>
+          <ul>
+            <li>
+                  <code>meta[name="viewport"]</code>
+                  <br/>Fix any of the following:
+  user-scalable=no on &lt;meta&gt; tag disables zooming on mobile devices
+                </li>
+          </ul>
+        </div>
+</body>
+</html>
